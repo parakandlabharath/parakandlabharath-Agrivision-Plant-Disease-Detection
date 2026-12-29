@@ -1,11 +1,24 @@
 <div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+  <h1>🌱 AGRIVISION</h1>
 
-  <h1>Built with AI Studio</h2>
+  <h3>AI-Assisted Plant Disease Detection</h3>
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+  <p>
+    An intelligent web application for plant leaf disease classification,
+    disease information, and explainable visualizations.
+  </p>
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+  <p>
+    <img src="https://img.shields.io/badge/Project-Academic%202025--2026-green" alt="Academic Project"/>
+    <img src="https://img.shields.io/badge/Frontend-React%20%2B%20TypeScript-blue" alt="React TypeScript"/>
+    <img src="https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-lightgrey" alt="Node Express"/>
+  </p>
+
+  <a href="https://github.com/parakandlabharath/Agrivision-Plant-Disease-Detection">
+    View Repository
+  </a>
 
 </div>
+
+---
